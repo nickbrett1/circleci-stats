@@ -28,15 +28,15 @@
     }
   },
   "cycle": {
-    "elapsed_days": -21,
+    "elapsed_days": -20,
     "end": "2027-01-22",
-    "fraction_elapsed": -0.677,
+    "fraction_elapsed": -0.645,
     "length_days": 31,
-    "remaining_days": 52,
+    "remaining_days": 51,
     "start": "2026-12-23",
     "start_day": 23
   },
-  "generated_at": "2026-12-02T22:09:02.976242+00:00",
+  "generated_at": "2026-12-03T21:52:43.815587+00:00",
   "limits": {
     "oss": 400000,
     "private": 30000
@@ -62,8 +62,8 @@
       "runs": 0
     },
     "last-90-days": {
-      "credits": 33664,
-      "runs": 402
+      "credits": 21519,
+      "runs": 270
     }
   }
 }
