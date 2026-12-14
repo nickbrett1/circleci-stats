@@ -28,15 +28,15 @@
     }
   },
   "cycle": {
-    "elapsed_days": -10,
+    "elapsed_days": -9,
     "end": "2027-01-22",
-    "fraction_elapsed": -0.323,
+    "fraction_elapsed": -0.29,
     "length_days": 31,
-    "remaining_days": 41,
+    "remaining_days": 40,
     "start": "2026-12-23",
     "start_day": 23
   },
-  "generated_at": "2026-12-13T15:05:36.921645+00:00",
+  "generated_at": "2026-12-14T05:56:17.542206+00:00",
   "limits": {
     "oss": 400000,
     "private": 30000
