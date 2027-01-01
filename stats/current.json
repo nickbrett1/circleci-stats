@@ -11,7 +11,7 @@
       "recent30_pct": 0.0,
       "runs": 0,
       "status": "on-track",
-      "used_so_far_est": 0.0
+      "used_so_far_est": -0.0
     },
     "private": {
       "credits_window": 0,
@@ -24,19 +24,19 @@
       "recent30_pct": 0.0,
       "runs": 0,
       "status": "on-track",
-      "used_so_far_est": 0.0
+      "used_so_far_est": -0.0
     }
   },
   "cycle": {
-    "elapsed_days": 8,
-    "end": "2027-01-22",
-    "fraction_elapsed": 0.258,
+    "elapsed_days": -22,
+    "end": "2027-02-22",
+    "fraction_elapsed": -0.71,
     "length_days": 31,
-    "remaining_days": 23,
-    "start": "2026-12-23",
+    "remaining_days": 53,
+    "start": "2027-01-23",
     "start_day": 23
   },
-  "generated_at": "2026-12-31T21:36:22.669988+00:00",
+  "generated_at": "2027-01-01T02:15:15.546301+00:00",
   "limits": {
     "oss": 400000,
     "private": 30000
